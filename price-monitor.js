@@ -47,7 +47,7 @@ const CONFIG = {
 
   // Discount rule ONLY (no minimum price rule):
   // Alert when discount is >= 30% below historical average JSON price
-  minDiscountPercent: parseFloat(process.env.MIN_DISCOUNT_PERCENT || "30"),
+  minDiscountPercent: parseFloat(process.env.MIN_DISCOUNT_PERCENT || "50"),
 
   // Max repeat alerts per product if price has not changed by >= 15% of avg price
   maxAlertsPerSamePrice: parseInt(
